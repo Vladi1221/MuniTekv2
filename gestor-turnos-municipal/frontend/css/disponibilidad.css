@@ -1,0 +1,260 @@
+.disponibilidad-main {
+  min-height: calc(100vh - 86px);
+  padding: 2.25rem 0 3.5rem;
+}
+
+.disponibilidad-titulo {
+  margin: 0;
+  font-family: var(--fuente-titulos);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.05;
+  color: var(--color-ciruela);
+}
+
+.disponibilidad-subtitulo {
+  max-width: 42rem;
+  margin: 0.6rem 0 1.5rem;
+  color: #715d6d;
+}
+
+.panel-disponibilidad {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #eadde6;
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgb(54 23 61 / 8%);
+}
+
+.barra-filtros {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: end;
+  padding: 1.1rem;
+  border-bottom: 1px solid #eadde6;
+}
+
+.filtro-label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #715d6d;
+}
+
+.filtro-control {
+  width: 100%;
+  height: 42px;
+  padding: 0 0.75rem;
+  border: 1px solid var(--color-borde-campo);
+  border-radius: 8px;
+  background: white;
+  color: var(--color-texto);
+  font: inherit;
+}
+
+.barra-calendario {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.1rem 0.75rem;
+}
+
+.barra-calendario h2 {
+  margin: 0;
+  font-family: var(--fuente-titulos);
+  font-size: 1.25rem;
+}
+
+.controles-semana {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.boton-semana,
+.boton-hoy {
+  height: 38px;
+  border: 1px solid #d7c2d0;
+  border-radius: 8px;
+  background: white;
+  color: var(--color-ciruela);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boton-semana {
+  width: 38px;
+  font-size: 1.15rem;
+}
+
+.boton-hoy {
+  padding: 0 0.75rem;
+}
+
+.calendario {
+  display: grid;
+  grid-template-columns: 74px repeat(5, minmax(120px, 1fr));
+  overflow-x: auto;
+  min-width: 680px;
+}
+
+.cabecera-hora,
+.dia-cabecera {
+  min-height: 62px;
+  border-bottom: 1px solid #eadde6;
+  border-right: 1px solid #f0e7ed;
+  background: #fffafd;
+}
+
+.dia-cabecera {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.dia-cabecera span {
+  color: #887381;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.dia-cabecera strong {
+  font-family: var(--fuente-titulos);
+  font-size: 1.15rem;
+}
+
+.dia-cabecera.es-hoy {
+  color: white;
+  background: var(--color-ciruela);
+}
+
+.dia-cabecera.es-hoy span,
+.dia-cabecera.es-hoy strong {
+  color: white;
+}
+
+.cabecera-hora {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 0.7rem;
+  color: #887381;
+  font-size: 0.72rem;
+}
+
+.hora {
+  min-height: 64px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 0.55rem;
+  border-right: 1px solid #f0e7ed;
+  border-bottom: 1px solid #f0e7ed;
+  color: #887381;
+  font-size: 0.75rem;
+}
+
+.slot {
+  min-height: 64px;
+  margin: 0;
+  border: 0;
+  border-right: 1px solid #f0e7ed;
+  border-bottom: 1px solid #f0e7ed;
+  background: white;
+  color: #715d6d;
+  cursor: pointer;
+  position: relative;
+}
+
+.slot.disponible {
+  background: #fff7dc;
+}
+
+.slot.disponible::after {
+  content: "Disponible";
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  background: #ffe37f;
+  color: #36173d;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.slot.ocupado {
+  background: #f6f1f4;
+  color: #ad9da6;
+  cursor: not-allowed;
+}
+
+.slot.ocupado::after {
+  content: "Ocupado";
+  font-size: 0.72rem;
+}
+
+.slot.seleccionado {
+  background: #efe1ed;
+  box-shadow: inset 0 0 0 2px var(--color-ciruela);
+}
+
+.leyenda {
+  display: flex;
+  gap: 1.25rem;
+  padding: 0.9rem 1.1rem;
+  color: #715d6d;
+  font-size: 0.78rem;
+}
+
+.leyenda span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.leyenda i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ffe37f;
+}
+
+.leyenda .ocupado {
+  background: #dfd4db;
+}
+
+.seleccion-resumen {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  border-top: 1px solid #eadde6;
+  background: #fffaf8;
+}
+
+.seleccion-resumen p {
+  margin: 0;
+  color: #715d6d;
+}
+
+.seleccion-resumen strong {
+  color: var(--color-ciruela);
+}
+
+@media (max-width: 760px) {
+  .barra-filtros {
+    grid-template-columns: 1fr;
+  }
+
+  .barra-calendario {
+    align-items: flex-start;
+  }
+
+  .seleccion-resumen {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

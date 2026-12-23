@@ -4,17 +4,21 @@ import { pathToFileURL } from 'node:url';
 
 const HTML = 'text/html; charset=utf-8';
 const CSS = 'text/css; charset=utf-8';
+const JS = 'text/javascript; charset=utf-8';
 const JPG = 'image/jpeg';
 const PNG =  'image/png'
 
 const archivos = new Map([
   ['/', ['../frontend/index.html', HTML]],
   ['/solicitud-turnos.html', ['../frontend/solicitud-turnos.html', HTML]],
+  ['/disponibilidad.html', ['../frontend/disponibilidad.html', HTML]],
   ['/mis-turnos.html', ['../frontend/mis-turnos.html', HTML]],
   ['/acceso-ciudadano.html', ['../frontend/acceso-ciudadano.html', HTML]],
   ['/css/base.css', ['../frontend/css/base.css', CSS]],
   ['/css/componentes.css', ['../frontend/css/componentes.css', CSS]],
   ['/css/inicio.css', ['../frontend/css/inicio.css', CSS]],
+  ['/css/disponibilidad.css', ['../frontend/css/disponibilidad.css', CSS]],
+  ['/js/disponibilidad.js', ['../frontend/js/disponibilidad.js', JS]],
   ['/img/ciudad.jpg', ['../frontend/img/ciudad.jpg', JPG]],
   ['/img/lupa.png', ['../frontend/img/lupa.png', PNG]],
   ['/img/usuario.png', ['../frontend/img/usuario.png', PNG]],
