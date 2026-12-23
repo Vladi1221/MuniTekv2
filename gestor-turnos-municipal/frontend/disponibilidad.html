@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MuniTek | Disponibilidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Poppins:wght@400;600;700&family=Red+Hat+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/disponibilidad.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor contenedor_encabezado_fila">
+      <div class="marca-descripcion">
+        <a class="marca" href="/">MuniTek</a>
+        <span>Portal de gestión vecinal</span>
+      </div>
+      <nav class="menu" aria-label="Principal">
+        <a class="menu_link" href="/">Inicio</a>
+        <a class="menu_link" href="/#guia-tramites">Guía de trámites</a>
+        <a class="menu_link" href="/mis-turnos.html">Mis turnos</a>
+        <a class="menu_link" href="/disponibilidad.html" aria-current="page">Disponibilidad</a>
+        <a class="menu_link" href="/solicitud-turnos.html">Solicitar turno</a>
+      </nav>
+      <a class="boton boton_suave" href="/acceso-ciudadano.html">
+        <img class="icono-usuario" src="/img/usuario.png" alt="">
+        Ingresá a tu cuenta
+      </a>
+    </div>
+  </header>
+
+  <main class="disponibilidad-main">
+    <div class="contenedor">
+      <h1 class="disponibilidad-titulo">Disponibilidad de turnos</h1>
+      <p class="disponibilidad-subtitulo">Consultá los horarios disponibles y elegí el turno que mejor se adapte a tu gestión.</p>
+
+      <section class="panel-disponibilidad" aria-label="Tablero de disponibilidad">
+        <div class="barra-filtros">
+          <label>
+            <span class="filtro-label">Trámite</span>
+            <select class="filtro-control" id="filtro-tramite">
+              <option value="Licencia de conducir">Licencia de conducir</option>
+              <option value="Turnera salud">Turnera salud</option>
+              <option value="Reclamos vecinales">Reclamos vecinales</option>
+            </select>
+          </label>
+          <label>
+            <span class="filtro-label">Sede</span>
+            <select class="filtro-control" id="filtro-sede">
+              <option value="Central">Sede Central</option>
+              <option value="Norte">Centro Barrial Norte</option>
+              <option value="Sur">Centro Barrial Sur</option>
+            </select>
+          </label>
+          <label>
+            <span class="filtro-label">Duración</span>
+            <select class="filtro-control" id="filtro-duracion">
+              <option value="30">30 minutos</option>
+              <option value="60">1 hora</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="barra-calendario">
+          <h2 id="titulo-semana">Semana</h2>
+          <div class="controles-semana">
+            <button class="boton-semana" id="semana-anterior" type="button" aria-label="Semana anterior">&#8249;</button>
+            <button class="boton-hoy" id="hoy" type="button">Hoy</button>
+            <button class="boton-semana" id="semana-siguiente" type="button" aria-label="Semana siguiente">&#8250;</button>
+          </div>
+        </div>
+
+        <div id="calendario" class="calendario" role="grid" aria-label="Calendario semanal de turnos"></div>
+
+        <div class="leyenda" aria-label="Leyenda">
+          <span><i></i> Disponible</span>
+          <span><i class="ocupado"></i> Ocupado</span>
+        </div>
+
+        <div class="seleccion-resumen">
+          <p id="seleccion-texto">Seleccioná un horario disponible.</p>
+          <a class="boton" id="continuar" href="/solicitud-turnos.html" aria-disabled="true">Continuar</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/js/disponibilidad.js"></script>
+</body>
+</html>
