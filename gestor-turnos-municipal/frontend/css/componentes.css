@@ -62,7 +62,7 @@
   color: var(--color-rosado);
 }
 .marca {
-  font-family: var(--fuente-titulos);
+  font-family: var(--fuente-titulo-principal);
   font-size: 1.25rem;
   font-weight: 700;
   color: inherit;

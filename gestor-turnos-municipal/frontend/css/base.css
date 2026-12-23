@@ -8,8 +8,9 @@
     --color-marron: #a04600;
     --color-borde: #e3c9c5;
     --color-borde-campo: #8c6f85;
+    --fuente-titulo-principal: "Chakra Petch", sans-serif;
     --fuente-titulos: "Red Hat Display", sans-serif;
-    --fuente-texto: "Radio Canada Big", sans-serif;
+    --fuente-texto:  "Poppins", sans-serif;
 
     --radio: 8px;
 }
