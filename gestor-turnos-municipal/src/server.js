@@ -2,10 +2,28 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
+const HTML = 'text/html; charset=utf-8';
+const CSS = 'text/css; charset=utf-8';
+const JPG = 'image/jpeg';
+const PNG =  'image/png'
+
 const archivos = new Map([
-  ['/', ['../public/index.html', 'text/html; charset=utf-8']],
-  ['/styles.css', ['../public/styles.css', 'text/css; charset=utf-8']],
-  ['/app.js', ['../public/app.js', 'text/javascript; charset=utf-8']]
+  ['/', ['../frontend/index.html', HTML]],
+  ['/solicitud-turnos.html', ['../frontend/solicitud-turnos.html', HTML]],
+  ['/mis-turnos.html', ['../frontend/mis-turnos.html', HTML]],
+  ['/acceso-ciudadano.html', ['../frontend/acceso-ciudadano.html', HTML]],
+  ['/css/base.css', ['../frontend/css/base.css', CSS]],
+  ['/css/componentes.css', ['../frontend/css/componentes.css', CSS]],
+  ['/css/inicio.css', ['../frontend/css/inicio.css', CSS]],
+  ['/img/ciudad.jpg', ['../frontend/img/ciudad.jpg', JPG]],
+  ['/img/lupa.png', ['../frontend/img/lupa.png', PNG]],
+  ['/img/usuario.png', ['../frontend/img/usuario.png', PNG]],
+  ['/img/licencia.png', ['../frontend/img/licencia.png', PNG]],
+  ['/img/salud.png', ['../frontend/img/salud.png', PNG]],
+  ['/img/vecinos.png', ['../frontend/img/vecinos.png', PNG]],
+  ['/img/flecha-derecha.png', ['../frontend/img/flecha-derecha.png', PNG]],
+  ['/img/portal-notebook.jpg', ['../frontend/img/portal-notebook.jpg', JPG]]
+
 ]);
 
 function json(res, status, datos) {
