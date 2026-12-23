@@ -1,0 +1,33 @@
+:root {
+    --color-ciruela: #36173D;
+    --color-amarillo: #FFE37F;
+    --color-fondo: #fff9f7;
+    --color-rosado: #ffe8e3;
+    --color-rojo: #c72c28;
+    --color-texto: #220e21;
+    --color-marron: #a04600;
+    --color-borde: #e3c9c5;
+    --color-borde-campo: #8c6f85;
+    --fuente-titulos: "Red Hat Display", sans-serif;
+    --fuente-texto: "Radio Canada Big", sans-serif;
+
+    --radio: 8px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-texto);
+    line-height: 1.5;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+.contenedor {
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+}

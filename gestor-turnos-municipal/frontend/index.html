@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MuniTek | Gestor municipal de turnos</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&family=Red+Hat+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/inicio.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor contenedor_encabezado_fila">
+
+      <div class="marca-descripcion">
+        <a class="marca" href="/">MuniTek</a>
+        <span>Portal de gestión vecinal</span>
+      </div>
+
+      <nav class="menu" aria-label="Principal">
+        <a class="menu_link" href="/" aria-current="page">Inicio</a>
+        <a class="menu_link" href="/#guia-tramites">Guía de trámites</a>
+        <a class="menu_link" href="/mis-turnos.html">Mis turnos</a>
+        <a class="menu_link" href="/solicitud-turnos.html">Solicitar turno</a>
+      </nav>
+      
+      <a class="boton boton_suave" href="/acceso-ciudadano.html">
+        <img class="icono-usuario" src="/img/usuario.png" alt="">
+        Ingresá a tu cuenta
+      </a>
+    </div>
+  </header>
+
+  <main>
+      <section class="portada">
+        <div class="contenedor">
+          <div class="portada_contenido">
+            <h1 class="portada_titulo">Tus gestiones municipales, <span class="titulo_color">más simples</span></h1>
+            <p class="portada_texto">Consultá los trámites disponibles y reservá tu turno online, sin filas ni llamados.</p>
+            
+            <div class="campo buscador">
+              <input class="campo_control" id="buscador" type="search" placeholder="Buscar un trámite (ej. licencia)" aria-label="Buscar un trámite">
+              <button class="buscador_boton" type="submit" aria-label="Buscar">
+                <img class="icono-lupa" src="/img/lupa.png" alt="">
+              </button>
+            </div>
+          
+          </div>
+        </div>
+        <svg class="portada_onda" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,32 C240,64 480,0 720,24 C960,48 1200,8 1440,32 L1440,56 L0,56 Z"></path>
+        </svg>
+    </section>
+
+    <section class="guia" id="guia-tramites">
+      <div class="contenedor">
+        <h2 class="guia_titulo">Guía de trámites</h2>
+
+        <ul class="guia_lista">
+          <li class="tramite">
+            <img class="icono-tramite" src="/img/licencia.png" alt="">
+            <h3 class="tramite_nombre">Licencia de conducir</h3>
+            <p class="tramite_descripcion">Renovación, duplicado, ampliación y certificado de legalidad vial.</p>
+            <a class="tramite_link" href="/solicitud-turnos.html">Solicitar
+              <img class="icono-flecha" src="/img/flecha-derecha.png" alt="">
+            </a>
+          </li>
+          <li class="tramite">
+            <img class="icono-tramite" src="/img/salud.png" alt="">
+            <h3 class="tramite_nombre">Turnera Salud</h3>
+            <p class="tramite_descripcion">Turnos en centros barriales y vacunación.</p>
+            <a class="tramite_link" href="/solicitud-turnos.html">Solicitar
+              <img class="icono-flecha" src="/img/flecha-derecha.png" alt="">
+            </a>
+          </li>
+          <li class="tramite">
+            <img class="icono-tramite" src="/img/vecinos.png" alt="">
+            <h3 class="tramite_nombre">Reclamos vecinales</h3>
+            <p class="tramite_descripcion">Reportes de alumbrado, arbolado, vía pública y seguimiento online.</p>
+            <a class="tramite_link" href="/solicitud-turnos.html">Solicitar
+              <img class="icono-flecha" src="/img/flecha-derecha.png" alt="">
+            </a>
+          </li>
+        </ul>
+
+        <p id="sin-resultados" role="status"></p>
+      </div>
+    </section>
+
+    <section class="banner">
+      <div class="contenedor banner_columnas">
+        <div class="info_banner">
+          <h2 class="banner_titulo">Un municipio más <br><span class="banner_titulo_distinto">ágil y transparente</span></h2>
+          <p class="banner_descripcion">MuniTek integra las secretarías municipales en una plataforma única. Podés iniciar gestiones desde tu casa, conocer los requisitos exactos antes de asistir y recibir atención puntual sin esperas innecesarias.</p>
+        </div>
+        <img class="imagen_banner" src="/img/portal-notebook.jpg" alt="Una persona usa el portal de MuniTek en su notebook">
+      </div>
+    </section>
+  </main>
+</body>
+</html>
